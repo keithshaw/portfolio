@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Keith Shaw — Full-stack product engineer" />
+  <title>Keith Shaw — Portfolio</title>
+
+  <meta property="og:title" content="Keith Shaw — Portfolio" />
+  <meta property="og:description" content="Full-stack product engineer. Clean architecture, performance, and reliable shipping." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Keith Shaw</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-cta">
+        <a class="btn btn-ghost" id="btnGithub" href="#" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn" id="btnEmail" href="#">Email</a>
+      </div>
+
+      <button class="iconbtn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span class="iconbtn-lines" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="mobilemenu" id="mobileMenu" hidden>
+      <div class="container mobilemenu-inner">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <div class="mobilemenu-cta">
+          <a class="btn btn-ghost" id="btnGithubMobile" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" id="btnEmailMobile" href="#">Email</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Remote • Full-stack product engineer</p>
+
+          <h1>
+            I build and ship modern web products
+            <span class="muted">with clean architecture and real UX polish.</span>
+          </h1>
+
+          <p class="lede">
+            I take features from idea → implementation → production: UI, APIs, data, integrations, and deployments.
+            Below are live projects with previews, stacks, and links to code.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" href="#work">View work</a>
+            <a class="btn btn-ghost" id="btnResume" href="./assets/Resume-Shaw_Keith.pdf" target="_blank" rel="noreferrer">
+              Resume (PDF)
+            </a>
+          </div>
+
+          <!-- JS populates these -->
+          <div class="chips" id="heroChips" aria-label="Highlights"></div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <div class="hero-metric">
+              <div class="hero-metric-label">Availability</div>
+              <div class="hero-metric-value">Open to remote roles & contract</div>
+            </div>
+            <div class="hero-metric">
+              <div class="hero-metric-label">What I do</div>
+              <div class="hero-metric-value">Frontend systems • APIs • Performance • CI/CD</div>
+            </div>
+            <div class="hero-metric">
+              <div class="hero-metric-label">Links</div>
+              <div class="hero-metric-value">
+                <a id="heroGithub" href="#" target="_blank" rel="noreferrer">github.com/keithshaw</a>
+                <span class="sep">·</span>
+                <a id="heroEmail" href="#">ShawKeith@icloud.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p class="muted">
+            Click a card for the live site. Use “Preview” for screenshots + stack + links.
+          </p>
+          <div class="filters">
+            <button class="pill pill-active" data-filter="all" type="button">All</button>
+            <button class="pill" data-filter="website" type="button">Web</button>
+            <button class="pill" data-filter="game" type="button">Games</button>
+          </div>
+        </div>
+
+        <div class="grid" id="projectGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="two-col">
+          <div>
+            <h2>About</h2>
+            <p>
+              I’m a full-stack engineer who’s most useful when you need someone to
+              <strong>own a feature end-to-end</strong> — UI → API → data → deployment — and ship it cleanly.
+            </p>
+            <p>
+              I build with modern JavaScript/TypeScript stacks (React + Node) and I’m comfortable modernizing
+              established codebases (PHP/MySQL) without turning delivery into a science project.
+            </p>
+            <p class="muted">
+              I care about performance, accessibility, and maintainability — and I like leaving systems easier to work in than I found them.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>What you can rely on</h3>
+            <ul class="checklist">
+              <li>Product-minded UI with strong UX polish & accessibility</li>
+              <li>APIs, integrations, and data flows (pragmatic over fragile)</li>
+              <li>Refactors that reduce complexity while protecting velocity</li>
+              <li>Deploy ownership: CI/CD, environments, monitoring-minded shipping</li>
+            </ul>
+
+            <div class="mini">
+              <div class="mini-k">Core stack</div>
+              <div class="mini-v" id="skillsCloud"></div>
+              <div class="mini-k">Working style</div>
+              <div class="mini-v">Remote • Async-friendly • Documentation-forward</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <h2>Let’s build something that ships</h2>
+            <p class="muted">
+              If you’re hiring for a full-stack / frontend-leaning product engineer,
+              the fastest way to reach me is
+              <a id="contactEmail" href="#">email</a>.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn" id="btnEmail2" href="#">Email me</a>
+            <a class="btn btn-ghost" id="btnGithub2" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <span class="muted">© <span id="year"></span> Keith Shaw</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Project preview">
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-card" role="document">
+      <div class="modal-head">
+        <div>
+          <div class="modal-title" id="modalTitle">Preview</div>
+          <div class="modal-sub" id="modalSub">—</div>
+        </div>
+        <button class="iconbtn" id="modalClose" aria-label="Close preview" type="button">
+          <span class="x" aria-hidden="true">×</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-imgwrap" id="modalImgWrap"></div>
+        <div class="modal-links" id="modalLinks"></div>
+        <div class="modal-tech" id="modalTech"></div>
+        <div class="modal-desc" id="modalDesc"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

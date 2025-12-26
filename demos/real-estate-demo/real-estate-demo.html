@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coastal Realty Group – Property Showcase</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Modern real estate showcase featuring listings, agent profiles, and simple contact options.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="re-header">
+    <div class="re-brand">
+      <div class="re-logo"></div>
+      <div class="re-brand-text">
+        <h1>Coastal Realty Group</h1>
+        <p>Real Estate on the Oregon Coast</p>
+      </div>
+    </div>
+    <nav class="re-nav">
+      <a href="#listings">Listings</a>
+      <a href="#agent">Agent</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="re-hero">
+    <div class="re-hero-inner">
+      <h2>Find Your Perfect Coastal Home</h2>
+      <p>Modern real estate website demo showcasing featured listings, agent bio, and easy contact options.</p>
+      <a href="#contact" class="re-btn-primary">Request a Showing</a>
+    </div>
+  </section>
+
+  <!-- FEATURED LISTINGS -->
+  <section id="listings" class="re-section">
+    <h3 class="re-section-title">Featured Properties</h3>
+    <p class="re-section-desc">Browse a few example listings below. These cards can link to full pages or MLS data.</p>
+
+    <div class="re-listings-grid">
+      <article class="re-listing-card">
+        <img src="placeholder-house-1.jpg" alt="Property photo" class="re-image">
+        <h4>Oceanfront Cottage</h4>
+        <p class="re-price">$685,000 • 3 Bed • 2 Bath</p>
+        <p class="re-summary">Cozy oceanfront cottage with direct beach access and modern updates.</p>
+        <a href="#" class="re-link">View Details ↗</a>
+      </article>
+
+      <article class="re-listing-card">
+        <img src="placeholder-house-2.jpg" alt="Property photo" class="re-image">
+        <h4>Forest Retreat</h4>
+        <p class="re-price">$540,000 • 2 Bed • 1.5 Bath</p>
+        <p class="re-summary">Private wooded home minutes from town with vaulted ceilings and skylights.</p>
+        <a href="#" class="re-link">View Details ↗</a>
+      </article>
+
+      <article class="re-listing-card">
+        <img src="placeholder-house-3.jpg" alt="Property photo" class="re-image">
+        <h4>Modern Coastal Home</h4>
+        <p class="re-price">$1,150,000 • 4 Bed • 3 Bath</p>
+        <p class="re-summary">New construction with panoramic ocean views and premium finishes.</p>
+        <a href="#" class="re-link">View Details ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- AGENT SECTION -->
+  <section id="agent" class="re-section">
+    <h3 class="re-section-title">Meet Your Agent</h3>
+
+    <div class="re-agent-grid">
+      <div class="re-agent-photo">
+        <img src="agent-placeholder.jpg" alt="Agent photo">
+      </div>
+      <div class="re-agent-info">
+        <h4>Alexandra Reed</h4>
+        <p>Licensed Oregon Real Estate Broker</p>
+        <p>Born and raised on the Oregon Coast, Alexandra knows every tide, every trail, and every hidden gem. With 10+ years helping clients buy and sell coastal properties, she combines deep local knowledge with modern marketing that makes homes shine.</p>
+        <p><strong>Specialties:</strong> Oceanview homes, first-time buyers, relocations, investment properties.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="re-section">
+    <h3 class="re-section-title">Schedule a Showing</h3>
+
+    <form class="re-form">
+      <label>
+        <span>Your Name</span>
+        <input type="text" placeholder="Jane Doe">
+      </label>
+
+      <label>
+        <span>Email</span>
+        <input type="email" placeholder="you@example.com">
+      </label>
+
+      <label>
+        <span>Phone</span>
+        <input type="text" placeholder="(555) 555-5555">
+      </label>
+
+      <label>
+        <span>Message</span>
+        <textarea placeholder="Which property are you interested in?"></textarea>
+      </label>
+
+      <button class="re-btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="re-footer">
+    <p>© <span id="year"></span> Coastal Realty Group — Demo Site Template</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

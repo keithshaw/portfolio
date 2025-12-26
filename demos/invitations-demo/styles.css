@@ -1,0 +1,462 @@
+/* ---------- Base palette inspired by your floral frame ---------- */
+:root {
+  --bg: #f5f3f7;
+  --bg-soft: #f0eaef;
+  --mauve: #7a4b61;
+  --mauve-deep: #5b3046;
+  --sage: #c7d8c5;
+  --sage-deep: #7b927a;
+  --beige: #f5e8dc;
+  --gold: #d9a14b;
+  --ink: #2e2732;
+
+  --radius-card: 18px;
+  --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Global reset-ish ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top left, #ffffff, var(--bg));
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+main {
+  scroll-behavior: smooth;
+}
+
+/* ---------- Layout: header & footer ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(10px);
+  background: rgba(245, 243, 247, 0.92);
+  border-bottom: 1px solid rgba(122, 75, 97, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7rem 1.25rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid rgba(217, 161, 75, 0.7);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--mauve-deep);
+  background: linear-gradient(135deg, var(--beige), #ffffff);
+}
+
+.brand-name {
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: var(--mauve-deep);
+}
+
+.site-nav {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.nav-link {
+  border-radius: 999px;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.85rem;
+  text-decoration: none;
+  color: var(--mauve-deep);
+  border: 1px solid transparent;
+  background: transparent;
+}
+
+.nav-link:hover {
+  background: rgba(199, 216, 197, 0.35);
+}
+
+.nav-link--primary {
+  border-color: rgba(217, 161, 75, 0.7);
+  background: linear-gradient(135deg, var(--beige), #fffdf9);
+}
+
+.nav-link--primary:hover {
+  background: linear-gradient(135deg, #fffdf9, var(--beige));
+}
+
+.site-footer {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(46, 39, 50, 0.7);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+
+.hero-text {
+  max-width: 520px;
+  border-radius: var(--radius-card);
+  padding: 2.25rem 2rem;
+  background: #f7f5f9;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(217, 161, 75, 0.4);
+  position: relative;
+}
+
+/* Faux geometric frame lines */
+.hero-text::before,
+.hero-text::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(217, 161, 75, 0.7);
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+.hero-text::before {
+  inset: 12px 6px 18px 22px;
+}
+
+.hero-text::after {
+  inset: 18px 22px 10px 6px;
+  opacity: 0.7;
+}
+
+.hero-kicker {
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--mauve);
+  margin: 0 0 0.75rem;
+}
+
+.hero-title {
+  font-family: "Georgia", "Times New Roman", serif;
+  font-weight: 600;
+  line-height: 1.1;
+  font-size: 2rem;
+  margin: 0 0 0.8rem;
+  color: var(--mauve-deep);
+}
+
+.hero-subtitle {
+  margin: 0 0 1.4rem;
+  font-size: 0.95rem;
+  color: rgba(46, 39, 50, 0.8);
+}
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 3.5rem 1.5rem;
+}
+
+.section-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.section-inner--narrow {
+  max-width: 640px;
+}
+
+.section-lead {
+  margin-top: 0.4rem;
+  margin-bottom: 1.75rem;
+  font-size: 0.96rem;
+  color: rgba(46, 39, 50, 0.85);
+}
+
+/* Details layout */
+.section--details .section-inner {
+  background: #fdfbff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  padding: 2.25rem 1.75rem;
+  display: grid;
+  gap: 1.75rem;
+}
+
+.details-image-frame {
+  background: var(--bg-soft);
+  border-radius: 16px;
+  padding: 0.75rem;
+  border: 1px solid rgba(217, 161, 75, 0.4);
+}
+
+.details-image-frame img {
+  border-radius: 12px;
+  object-fit: cover;
+  aspect-ratio: 3 / 4;
+}
+
+.details-copy h2 {
+  font-family: "Georgia", "Times New Roman", serif;
+  margin-top: 0;
+  color: var(--mauve-deep);
+}
+
+.details-copy p {
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.highlight-list {
+  padding-left: 1.1rem;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+.highlight-list li {
+  margin-bottom: 0.25rem;
+}
+
+/* Price card */
+.price-card {
+  background: linear-gradient(135deg, #fffdf9, var(--beige));
+  border-radius: 16px;
+  padding: 1.2rem 1.3rem;
+  border: 1px solid rgba(217, 161, 75, 0.7);
+}
+
+.price-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.35rem;
+  font-size: 1rem;
+}
+
+.price {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.price span {
+  color: var(--mauve-deep);
+}
+
+.price-note {
+  margin-top: 0.4rem;
+  font-size: 0.82rem;
+  color: rgba(46, 39, 50, 0.8);
+}
+
+/* Inquiry */
+.section--inquiry {
+  background: radial-gradient(circle at top, #ffffff 0, #f5f3f7 52%, #f0eaef);
+}
+
+.inquiry-form {
+  background: #ffffff;
+  border-radius: var(--radius-card);
+  padding: 1.8rem 1.5rem 2rem;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(122, 75, 97, 0.12);
+}
+
+.field-group {
+  margin-bottom: 1rem;
+}
+
+.field-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.field-hint {
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: rgba(46, 39, 50, 0.7);
+}
+
+input,
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(122, 75, 97, 0.25);
+  padding: 0.55rem 0.7rem;
+  font: inherit;
+  outline: none;
+  background: #faf7fb;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--mauve);
+  box-shadow: 0 0 0 2px rgba(122, 75, 97, 0.18);
+  background: #ffffff;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 2.5rem;
+}
+
+.field-grid {
+  display: grid;
+  gap: 0.9rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.55rem 1.5rem;
+  font-size: 0.9rem;
+  border: 1px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease,
+    background 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-primary {
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--mauve), var(--mauve-deep));
+  box-shadow: 0 12px 24px rgba(90, 48, 70, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(90, 48, 70, 0.45);
+}
+
+.btn-outline {
+  color: var(--mauve-deep);
+  background: transparent;
+  border-color: rgba(122, 75, 97, 0.6);
+}
+
+.btn-outline:hover {
+  background: rgba(122, 75, 97, 0.06);
+}
+
+.form-submit {
+  margin-top: 0.25rem;
+}
+
+.form-message {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+/* Success / error styles through JS */
+.form-message--success {
+  color: var(--sage-deep);
+}
+
+.form-message--error {
+  color: #b3261e;
+}
+
+/* ---------- Responsive tweaks ---------- */
+@media (min-width: 720px) {
+  .hero {
+    min-height: 88vh;
+  }
+
+  .hero-text {
+    padding: 2.7rem 2.4rem;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .section--details .section-inner {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.1fr);
+    padding: 2.5rem 2.25rem;
+  }
+
+  .field-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .site-header {
+    padding-inline: 2.75rem;
+  }
+
+  .section {
+    padding-inline: 2.75rem;
+  }
+}
+.hero {
+  position: relative;
+  min-height: 80vh;
+  background: url("img/hero-bg.jpg") center/cover no-repeat;
+}
+
+/* --- IMPROVED HERO SECTION --- */
+
+.hero {
+  position: relative;
+  min-height: 95vh;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  
+  /* Center and show florals more strongly */
+  background: url("img/hero-bg.jpg") center top / cover no-repeat;
+
+  /* Add subtle darkening for better text readability */
+  background-blend-mode: lighten;
+}
+
+
+
+/* Make the card look grounded + elegant */
+.hero-text {
+  max-width: 620px;
+  padding: 2.75rem 2.5rem;
+
+  background: #ffffffd6; /* soft paper white */
+  border: 1px solid rgba(217, 161, 75, 0.6);
+  border-radius: 22px;
+
+  /* Premium depth */
+  box-shadow:
+    0 18px 36px rgba(0, 0, 0, 0.07),
+    0 4px 8px rgba(0, 0, 0, 0.04);
+
+  /* Softer geometric lines */
+}
+.hero-text::before,
+.hero-text::after {
+  border-color: rgba(217, 161, 75, 0.5);
+}

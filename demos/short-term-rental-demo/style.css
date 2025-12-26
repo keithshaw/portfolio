@@ -1,0 +1,328 @@
+/* ==================================
+   Short-Term Rental Demo – short-term-rental.css
+   ================================== */
+
+:root {
+  --bn-bg: #0b1120;
+  --bn-bg-card: #111827;
+  --bn-border-subtle: rgba(148, 163, 184, 0.4);
+  --bn-text-main: #e5e7eb;
+  --bn-text-muted: #9ca3af;
+  --bn-text-soft: #6b7280;
+  --bn-accent: #38bdf8;
+  --bn-accent-soft: rgba(56, 189, 248, 0.15);
+  --bn-accent-alt: #fbbf24;
+  --bn-radius-lg: 18px;
+  --bn-radius-pill: 999px;
+  --bn-shadow-soft: 0 24px 55px rgba(15, 23, 42, 0.85);
+  --bn-max-width: 1040px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top, #1f2937, #020617 65%);
+  color: var(--bn-text-main);
+}
+
+/* ----- Layout wrappers ----- */
+
+.bn-header,
+.bn-section,
+.bn-hero,
+.bn-footer {
+  max-width: var(--bn-max-width);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ============================
+   HEADER
+   ============================ */
+
+.bn-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  padding-bottom: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(2, 6, 23, 0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.9);
+}
+
+.bn-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bn-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  background: radial-gradient(circle at 20% 20%, #fbbf24, #38bdf8 55%, #0ea5e9);
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.6),
+    0 0 26px rgba(56, 189, 248, 0.6);
+}
+
+.bn-brand-name {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+.bn-nav {
+  display: flex;
+  gap: 14px;
+  font-size: 0.85rem;
+}
+
+.bn-nav a {
+  text-decoration: none;
+  color: var(--bn-text-soft);
+}
+
+.bn-nav a:hover {
+  color: var(--bn-accent);
+}
+
+/* ============================
+   HERO
+   ============================ */
+
+.bn-hero {
+  padding-top: 22px;
+  padding-bottom: 26px;
+}
+
+.bn-hero-content {
+  border-radius: var(--bn-radius-lg);
+  background: radial-gradient(circle at top left, #0ea5e9, transparent 55%),
+    linear-gradient(135deg, #111827, #020617);
+  padding: 22px 18px 20px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  box-shadow: var(--bn-shadow-soft);
+}
+
+.bn-hero-content h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+}
+
+.bn-hero-content p {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  color: var(--bn-text-muted);
+  max-width: 32rem;
+}
+
+.bn-btn-primary,
+.bn-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  border-radius: var(--bn-radius-pill);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.08s ease, box-shadow 0.12s ease,
+    background 0.12s ease, border-color 0.12s ease;
+}
+
+.bn-btn-primary {
+  background: linear-gradient(135deg, var(--bn-accent), #0ea5e9);
+  color: #0b1120;
+  border-color: rgba(15, 23, 42, 0.8);
+  box-shadow: 0 16px 40px rgba(56, 189, 248, 0.6);
+}
+
+.bn-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 22px 55px rgba(56, 189, 248, 0.8);
+}
+
+.bn-btn-secondary {
+  background: rgba(15, 23, 42, 0.85);
+  color: var(--bn-text-muted);
+  border-color: rgba(148, 163, 184, 0.6);
+}
+
+.bn-btn-secondary:hover {
+  background: rgba(15, 23, 42, 1);
+  color: var(--bn-text-main);
+}
+
+/* ============================
+   SECTIONS
+   ============================ */
+
+.bn-section {
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+.bn-section-title {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+
+/* ============================
+   GALLERY
+   ============================ */
+
+.bn-gallery-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+.bn-gallery-grid img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.85);
+}
+
+/* ============================
+   AMENITIES
+   ============================ */
+
+.bn-amenities-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9rem;
+  display: grid;
+  gap: 6px;
+}
+
+.bn-amenities-list li {
+  padding: 6px 9px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(55, 65, 81, 0.8);
+  color: var(--bn-text-muted);
+}
+
+/* ============================
+   LOCATION
+   ============================ */
+
+.bn-location-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.bn-map-placeholder {
+  border-radius: var(--bn-radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(31, 41, 55, 0.9);
+  background: radial-gradient(circle at center, #0ea5e9, #020617 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bn-map-fake {
+  padding: 30px 20px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: rgba(15, 23, 42, 0.9);
+  background: rgba(248, 250, 252, 0.9);
+  border-radius: 999px;
+}
+
+.bn-location-details h4 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.bn-location-details p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: var(--bn-text-muted);
+}
+
+/* ============================
+   BOOKING
+   ============================ */
+
+.bn-booking-info {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  color: var(--bn-text-soft);
+}
+
+.bn-booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+
+.bn-footer {
+  padding-top: 20px;
+  padding-bottom: 26px;
+  max-width: var(--bn-max-width);
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  font-size: 0.8rem;
+  color: var(--bn-text-soft);
+  border-top: 1px solid rgba(15, 23, 42, 0.9);
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+
+@media (min-width: 720px) {
+  .bn-header {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .bn-hero,
+  .bn-section,
+  .bn-footer {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .bn-hero-content {
+    padding: 28px 24px 24px;
+  }
+
+  .bn-gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .bn-location-grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
+  }
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FloriLetter Studio – Custom Handmade Invitations</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">FL</span>
+      <span class="brand-name">FloriLetter Studio</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#details" class="nav-link">Details</a>
+      <a href="#inquiry" class="nav-link nav-link--primary">Inquiry</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- “Page” 1 – Hero -->
+    <section id="home" class="hero">
+      <div class="hero-overlay">
+        <div class="hero-text">
+          <p class="hero-kicker">Custom Handmade Invitations</p>
+          <h1 class="hero-title">
+            A little paper piece<br />
+            of your special day.
+          </h1>
+          <p class="hero-subtitle">
+            Bespoke invitations for weddings, showers, and every occasion that
+            deserves more than a template.
+          </p>
+          <a href="#inquiry" class="btn btn-primary">Start Your Design</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- “Page” 1 – Example & pricing -->
+    <section id="details" class="section section--details">
+      <div class="section-inner">
+        <div class="details-image">
+          <!-- Replace src with an actual invitation photo -->
+          <div class="details-image-frame">
+            <img
+              src="img/invitation.jpg"
+              alt="Handmade wedding invitation"
+            />
+          </div>
+        </div>
+        <div class="details-copy">
+          <h2>Handcrafted invitations, designed for you.</h2>
+          <p>
+            Every suite is lettered, layered, and assembled by hand. We blend
+            soft florals, warm metallics, and modern type to capture the exact
+            feeling of your day.
+          </p>
+
+          <ul class="highlight-list">
+            <li>Custom design consultation</li>
+            <li>Color palette pulled from your wedding or event</li>
+            <li>Matching RSVP, details, and envelope options</li>
+          </ul>
+
+          <div class="price-card">
+            <h3>Custom invitation suites</h3>
+            <p class="price">Starting at <span>$14.99</span> per invitation</p>
+            <p class="price-note">
+              Pricing includes design, premium cardstock, and hand assembly.
+              Final cost varies based on print method and embellishments.
+            </p>
+            <a href="#inquiry" class="btn btn-outline">Tell us about your event</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- “Page” 2 – Inquiry form -->
+    <section id="inquiry" class="section section--inquiry">
+      <div class="section-inner section-inner--narrow">
+        <h2>Inquiry &amp; Design Details</h2>
+        <p class="section-lead">
+          Share a few details and we’ll follow up with a custom quote and design
+          ideas tailored to your event.
+        </p>
+
+        <form id="inquiry-form" class="inquiry-form">
+          <!-- Contact basics -->
+          <div class="field-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+
+          <div class="field-grid">
+            <div class="field-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="field-group">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" />
+            </div>
+          </div>
+
+          <!-- Event details -->
+          <div class="field-grid">
+            <div class="field-group">
+              <label for="event-type">Event Type</label>
+              <input
+                type="text"
+                id="event-type"
+                name="eventType"
+                placeholder="Wedding, shower, anniversary, etc."
+              />
+            </div>
+            <div class="field-group">
+              <label for="wedding-date">Wedding / Event Date</label>
+              <input type="date" id="wedding-date" name="weddingDate" />
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field-group">
+              <label for="guest-count">Approx. Guest Count</label>
+              <input
+                type="number"
+                id="guest-count"
+                name="guestCount"
+                min="0"
+                placeholder="e.g. 80"
+              />
+            </div>
+            <div class="field-group">
+              <label for="budget">Estimated Budget (optional)</label>
+              <input
+                type="text"
+                id="budget"
+                name="budget"
+                placeholder="$150–$500, etc."
+              />
+            </div>
+          </div>
+
+          <!-- Colors + themes -->
+          <div class="field-group">
+            <label for="colors">
+              Colors &amp; palette
+              <span class="field-hint">(dark mauve, light greens, beige, etc.)</span>
+            </label>
+            <textarea
+              id="colors"
+              name="colors"
+              rows="2"
+              placeholder="Tell us your wedding or event colors."
+            ></textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="theme">
+              Theme &amp; vibe
+              <span class="field-hint">(romantic garden, coastal modern, classic, etc.)</span>
+            </label>
+            <textarea
+              id="theme"
+              name="theme"
+              rows="3"
+              placeholder="Share anything about your theme, venue, or overall feel."
+            ></textarea>
+          </div>
+
+          <div class="field-group">
+            <label for="notes">Anything else we should know?</label>
+            <textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              placeholder="Handmade touches you love, must-have details, timeline, etc."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">
+            Send Inquiry
+          </button>
+
+          <p id="form-message" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> FloriLetter Studio · Handmade invitations for every celebration.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
